@@ -102,7 +102,7 @@ theme: landscape
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: git@github.com:w-lianfu/tea.git
+  repo: git@github.com:w-lianfu/hexo-blog.git
   branch: main
   name: h5lianfu
   email: h5lianfu@gmail.com
